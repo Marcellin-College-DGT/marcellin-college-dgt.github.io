@@ -11,7 +11,6 @@ The steps for the tools are in the how-to guides. Use the guide when you need it
 
 | When you need to | Use the guide |
 | --- | --- |
-| get your Google Drive on a school computer | [Sign in to Google Drive for desktop](/guides/sign-in-to-google-drive-for-desktop/) |
 | open `my-page` in VS Code | [Open a project folder in VS Code](/guides/open-a-project-folder-in-vs-code/) |
 | add Live Server or Draw.io to VS Code | [Install VS Code extensions](/guides/install-vs-code-extensions/) |
 | make `index.html` and `style.css`, and preview with **Go Live** | [Start a web page](/guides/start-a-web-page/) |
